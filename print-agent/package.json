@@ -1,0 +1,25 @@
+{
+  "name": "eclipse-print-agent",
+  "version": "1.0.0",
+  "description": "Agent d'impression local pour Eclipse Lunch",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "build": "pkg . --targets node18-win-x64 --output eclipse-print-agent.exe"
+  },
+  "bin": "index.js",
+  "pkg": {
+    "assets": [
+      ".env"
+    ]
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.0",
+    "puppeteer-core": "^21.5.0",
+    "pdf-to-printer": "^1.5.0"
+  },
+  "devDependencies": {
+    "pkg": "^5.8.1"
+  }
+}
